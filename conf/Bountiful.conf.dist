@@ -1,0 +1,54 @@
+[worldserver]
+
+###################################################################################################
+# BOUNTIFUL
+#
+#    Gathering pays a little extra: each herb, ore vein or skinned beast has a chance to pay some gold, scaled to your character level.
+#    An herb or ore vein counts once per player until it respawns, the same rule as for skill-ups.
+#    The gatherer gets the money directly and a chat message says how much.
+###################################################################################################
+
+#
+#    Bountiful.Enable
+#        Default:     1 - (On)
+#                     0 - (Off)
+#
+
+Bountiful.Enable = 1
+
+#
+#    Bountiful.Chance
+#        Description: Percent chance (0 - 100) that one gather pays out.
+#        Default:     15
+#
+
+Bountiful.Chance = 15
+
+#
+#    Bountiful.Herbalism / Bountiful.Mining / Bountiful.Skinning
+#        Description: Which gathering counts.
+#        Default:     1 - (On)
+#                     0 - (Off)
+#
+
+Bountiful.Herbalism = 1
+Bountiful.Mining = 1
+Bountiful.Skinning = 1
+
+#
+#    Bountiful.CopperPerLevelMin / Bountiful.CopperPerLevelMax
+#        Description: A payout is the gatherer's character level times a random number of copper between these two.
+#                     Example at the defaults (1000 - 1500): level 10 = 1 - 1.5 gold, level 40 = 4 - 6 gold, level 80 = 8 - 12 gold.
+#        Default:     1000 and 1500
+#
+
+Bountiful.CopperPerLevelMin = 1000
+Bountiful.CopperPerLevelMax = 1500
+
+#
+#    Bountiful.CooldownSeconds
+#        Description: Seconds after a payout before the same character can get another one. 0 = no wait.
+#        Default:     30
+#
+
+Bountiful.CooldownSeconds = 30
