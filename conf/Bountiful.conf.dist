@@ -3,7 +3,7 @@
 ###################################################################################################
 # BOUNTIFUL
 #
-#    Gathering pays a little extra: each herb, ore vein or skinned beast has a chance to pay some gold, scaled to your character level.
+#    Gathering pays a little extra: each herb, ore vein or skinned beast has a chance to pay some gold, about what a quest or two of your level would.
 #    An herb or ore vein counts once per player until it respawns, the same rule as for skill-ups.
 #    The gatherer gets the money directly and a chat message says how much.
 ###################################################################################################
@@ -36,8 +36,18 @@ Bountiful.Mining = 1
 Bountiful.Skinning = 1
 
 #
+#    Bountiful.QuestsMin / Bountiful.QuestsMax
+#        Description: A payout is worth between this many quests: times what an average quest of the gatherer's level pays. The server works that out from its own quests when it starts.
+#                     Then the two CopperPerLevel options do not count. Both 0 = they do.
+#                     Example with 1 and 2: level 10 = 3 - 7 silver, level 30 = 27 - 55 silver, level 60 = 2 - 4 gold, level 70 = 6 - 12 gold, level 80 = 10 - 20 gold.
+#        Default:     1 and 2
+#
+Bountiful.QuestsMin = 1
+Bountiful.QuestsMax = 2
+#
 #    Bountiful.CopperPerLevelMin / Bountiful.CopperPerLevelMax
 #        Description: A payout is the gatherer's character level times a random number of copper between these two.
+#                     Only used when Bountiful.QuestsMin and QuestsMax are 0.
 #                     Example at the defaults (1000 - 1500): level 10 = 1 - 1.5 gold, level 40 = 4 - 6 gold, level 80 = 8 - 12 gold.
 #        Default:     1000 and 1500
 #
